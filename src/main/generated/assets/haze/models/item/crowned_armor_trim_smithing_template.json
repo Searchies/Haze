@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "haze:item/crowned_armor_trim_smithing_template"
+  }
+}

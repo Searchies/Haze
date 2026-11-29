@@ -3,13 +3,17 @@ package net.searchies.haze.datagen;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.data.recipes.SimpleCookingRecipeBuilder;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
+import net.searchies.haze.Haze;
 import net.searchies.haze.init.ModItems;
+import net.searchies.haze.init.datagen.ModTrimPatterns;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -70,6 +74,8 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 .unlockedBy("has_diamond_horse_armor", has(Items.DIAMOND_HORSE_ARMOR))
                 .unlockedBy("has_diamond_nautilus_armor", has(Items.DIAMOND_NAUTILUS_ARMOR))
                 .save(exporter, getSmeltingRecipeName(Items.DIAMOND));
+
+                trimSmithing(ModItems.CROWNED_ARMOR_TRIM_SMITHING_TEMPLATE, ModTrimPatterns.CROWNED, ResourceKey.create(Registries.RECIPE, Haze.id(getItemName(ModItems.CROWNED_ARMOR_TRIM_SMITHING_TEMPLATE) + "_smithing_trim")));
             }
         };
     }

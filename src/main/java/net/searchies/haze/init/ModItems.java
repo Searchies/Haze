@@ -14,7 +14,7 @@ import java.util.function.Function;
 
 public class ModItems {
     public static Item BAMBOOM = register("bamboom", BamboomItem::new, new Item.Properties().stacksTo(16));
-//    public static final Item HAZE_ARMOR_TRIM_SMITHING_TEMPLATE = register("haze_armor_trim_smithing_template", SmithingTemplateItem::createArmorTrimTemplate, new Item.Properties().rarity(Rarity.UNCOMMON).modelId(Haze.id("haze_trim")));
+    public static final Item CROWNED_ARMOR_TRIM_SMITHING_TEMPLATE = register("crowned_armor_trim_smithing_template", SmithingTemplateItem::createArmorTrimTemplate, new Item.Properties().rarity(Rarity.UNCOMMON));
 
     public static <T extends Item> T register(String name, Function<Item.Properties, T> itemFactory, Item.Properties settings) {
         ResourceKey<Item> itemKey = ResourceKey.create(Registries.ITEM, Haze.id(name));

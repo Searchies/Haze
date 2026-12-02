@@ -3,7 +3,6 @@ package net.searchies.haze.datagen;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricLanguageProvider;
 import net.minecraft.core.HolderLookup;
-import net.searchies.haze.init.ModCreativeTabs;
 import net.searchies.haze.init.ModItems;
 import net.searchies.haze.init.datagen.ModTrimPatterns;
 
@@ -20,6 +19,5 @@ public class ModLangProvider extends FabricLanguageProvider {
 
         translationBuilder.add(ModItems.CROWNED_ARMOR_TRIM_SMITHING_TEMPLATE, "Crowned Smithing Template");
         translationBuilder.add(ModTrimPatterns.CROWNED.identifier(), "Crowned Trim Pattern");
-        translationBuilder.add(ModCreativeTabs.CUSTOM_CREATIVE_TAB_KEY, "Haze");
     }
 }
